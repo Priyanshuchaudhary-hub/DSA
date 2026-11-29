@@ -145,6 +145,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0509-fibonacci-number](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [2235-add-two-integers](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2235-add-two-integers/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 ## Sorting
@@ -162,6 +163,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Dynamic Programming
@@ -215,6 +217,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0141-linked-list-cycle](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -295,4 +298,8 @@ It motivates me to keep solving and sharing more DSA problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0022-generate-parentheses/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 <!---LeetCode Topics End-->

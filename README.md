@@ -181,6 +181,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0022-generate-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -203,6 +204,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0142-linked-list-cycle-ii](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -162,6 +162,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0075-sort-colors](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
@@ -190,6 +191,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0020-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -244,6 +246,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0258-add-digits/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |

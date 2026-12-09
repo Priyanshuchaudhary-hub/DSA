@@ -184,6 +184,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0032-longest-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -192,6 +193,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0032-longest-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -247,6 +249,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0258-add-digits/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -164,6 +164,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0349-intersection-of-two-arrays](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 | [3524-find-x-value-of-array-i](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -227,6 +228,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0141-linked-list-cycle](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2442-count-number-of-distinct-integers-after-reverse-operations/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -249,6 +251,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0258-add-digits/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |

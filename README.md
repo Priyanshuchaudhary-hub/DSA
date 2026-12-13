@@ -184,6 +184,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0020-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [1021-remove-outermost-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -194,6 +195,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0020-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0739-daily-temperatures](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0739-daily-temperatures/) | Medium |
+| [1021-remove-outermost-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -203,6 +205,7 @@ It motivates me to keep solving and sharing more DSA problems.
 | [0020-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [1021-remove-outermost-parentheses](https://github.com/Priyanshuchaudhary-hub/DSA/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
